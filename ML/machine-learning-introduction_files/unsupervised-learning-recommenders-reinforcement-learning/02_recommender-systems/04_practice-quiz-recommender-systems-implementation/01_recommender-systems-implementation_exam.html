@@ -1,0 +1,352 @@
+<meta charset="utf-8"/>
+<h3>
+ Question 1
+</h3>
+<co-content>
+ <p>
+  Lecture described using ‘mean normalization’ to do feature scaling of the ratings. What equation below best describes this algorithm?
+ </p>
+</co-content>
+<form>
+ <label>
+  <input name="0" type="radio"/>
+  <co-content>
+   <span>
+   </span>
+   <span hasmath="true">
+    $$\begin{align}y_{norm}(i,j) &amp;= \frac {y(i,j) - \mu_i}{\sigma_i} \quad \text{where}\\ \mu_i &amp;= \frac{1}{\sum_{j} r(i,j)} \sum_{j:r(i,j)=1} y(i,j) \\ \sigma^2_i &amp;= \frac{1}{\sum_{j} r(i,j)} \sum_{j:r(i,j)=1} (y(i,j) - \mu_j)^2 \end{align}$$
+   </span>
+  </co-content>
+  <br/>
+ </label>
+ <label>
+  <input name="0" type="radio"/>
+  <co-content>
+   <span>
+   </span>
+   <span hasmath="true">
+    $$\begin{align}y_{norm}(i,j) &amp;= y(i,j) - \mu_i \quad \quad \text{where}\\ \mu_i &amp;= \frac{1}{\sum_{j} r(i,j)} \sum_{j:r(i,j)=1} y(i,j) \end{align}$$
+   </span>
+  </co-content>
+  <br/>
+ </label>
+ <label>
+  <input name="0" type="radio"/>
+  <co-content>
+   <span>
+   </span>
+   <span hasmath="true">
+    $$\begin{align}y_{norm}(i,j) &amp;= \frac {y(i,j) - \mu_i}{max_i - min_i} \quad \text{where}\\ \mu_i &amp;= \frac{1}{\sum_{j} r(i,j)} \sum_{j:r(i,j)=1} y(i,j) \end{align}$$
+   </span>
+  </co-content>
+  <br/>
+ </label>
+</form>
+<hr/>
+<h3>
+ Question 2
+</h3>
+<co-content>
+ <p>
+  The implementation of collaborative filtering utilized a custom training loop in TensorFlow. Is it true that TensorFlow always requires a custom training loop?
+ </p>
+</co-content>
+<form>
+ <label>
+  <input name="1" type="radio"/>
+  <co-content>
+   <span>
+    No: TensorFlow provides simplified training operations for some applications.
+   </span>
+  </co-content>
+  <br/>
+ </label>
+ <label>
+  <input name="1" type="radio"/>
+  <co-content>
+   <span>
+    Yes. TensorFlow gains flexibility by providing the user primitive operations they can combine in many ways.
+   </span>
+  </co-content>
+  <br/>
+ </label>
+</form>
+<hr/>
+<h3>
+ Question 3
+</h3>
+<co-content>
+ <p>
+ </p>
+ <p>
+  Once a model is trained, the 'distance' between features vectors gives an indication of how similar items are.
+ </p>
+ <p hasmath="true">
+  The squared distance between the two vectors $$\mathbf{x}^{(k)}$$ and $$\mathbf{x}^{(i)}$$ is:
+ </p>
+ <p hasmath="true">
+  $$ distance = \left\Vert \mathbf{x^{(k)}} - \mathbf{x^{(i)}} \right\Vert^2 = \sum_{l=1}^{n}(x_l^{(k)} -x_l^{(i)})^2$$
+ </p>
+ <p>
+ </p>
+ <p>
+  Using the table below, find the closest item to the movie "Pies, Pies, Pies".
+ </p>
+ <table columns="7" rows="4">
+  <tr>
+   <td>
+    <p>
+     Movie
+    </p>
+   </td>
+   <td>
+    <p>
+     User 1
+    </p>
+   </td>
+   <td>
+    <p>
+     …
+    </p>
+   </td>
+   <td>
+    <p>
+     User n
+    </p>
+   </td>
+   <td>
+    <p hasmath="true">
+     $$x_0$$
+    </p>
+   </td>
+   <td>
+    <p hasmath="true">
+     $$x_1$$
+    </p>
+   </td>
+   <td>
+    <p hasmath="true">
+     $$x_2$$
+    </p>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <p>
+     Pastries for Supper
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+     2.0
+    </p>
+   </td>
+   <td>
+    <p>
+     2.0
+    </p>
+   </td>
+   <td>
+    <p>
+     1.0
+    </p>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <p>
+     Pies, Pies, Pies
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+     2.0
+    </p>
+   </td>
+   <td>
+    <p>
+     3.0
+    </p>
+   </td>
+   <td>
+    <p>
+     4.0
+    </p>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <p>
+     Pies and You
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+    </p>
+   </td>
+   <td>
+    <p>
+     5.0
+    </p>
+   </td>
+   <td>
+    <p>
+     3.0
+    </p>
+   </td>
+   <td>
+    <p>
+     4.0
+    </p>
+   </td>
+  </tr>
+ </table>
+</co-content>
+<form>
+ <label>
+  <input name="2" type="radio"/>
+  <co-content>
+   <span>
+    Pastries for Supper
+   </span>
+  </co-content>
+  <br/>
+ </label>
+ <label>
+  <input name="2" type="radio"/>
+  <co-content>
+   <span>
+    Pies and You
+   </span>
+  </co-content>
+  <br/>
+ </label>
+</form>
+<hr/>
+<h3>
+ Question 4
+</h3>
+<co-content>
+ <p>
+  Which of these is an example of the cold start problem? (Check all that apply.)
+ </p>
+</co-content>
+<form>
+ <label>
+  <input name="3" type="checkbox"/>
+  <co-content>
+   <span>
+    A recommendation system is unable to give accurate rating predictions for a new product that no users have rated.
+   </span>
+  </co-content>
+  <br/>
+ </label>
+ <label>
+  <input name="3" type="checkbox"/>
+  <co-content>
+   <span>
+    A recommendation system is unable to give accurate rating predictions for a new user that has rated few products.
+   </span>
+  </co-content>
+  <br/>
+ </label>
+ <label>
+  <input name="3" type="checkbox"/>
+  <co-content>
+   <span>
+    A recommendation system takes so long to train that users get bored and leave.
+   </span>
+  </co-content>
+  <br/>
+ </label>
+ <label>
+  <input name="3" type="checkbox"/>
+  <co-content>
+   <span>
+    A recommendation system is so computationally expensive that it causes your computer CPU to heat up, causing your computer to need to be cooled down and restarted.
+   </span>
+  </co-content>
+  <br/>
+ </label>
+</form>
+<hr/>
+<style>
+ body {
+    padding: 50px 85px 50px 85px;
+}
+
+table th, table td {
+    border: 1px solid #e0e0e0;
+    padding: 5px 20px;
+    text-align: left;
+}
+input {
+    margin: 10px;
+}
+}
+th {
+    font-weight: bold;
+}
+td, th {
+    display: table-cell;
+    vertical-align: inherit;
+}
+img {
+    height: auto;
+    max-width: 100%;
+}
+pre {
+    display: block;
+    margin: 20px;
+    background: #424242;
+    color: #fff;
+    font-size: 13px;
+    white-space: pre-wrap;
+    padding: 9.5px;
+    margin: 0 0 10px;
+    border: 1px solid #ccc;
+}
+</style>
+<script async="" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+ MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$$','$$'], ['$','$'] ],
+      displayMath: [ ["\\[","\\]"] ],
+      processEscapes: true
+    }
+  });
+</script>
